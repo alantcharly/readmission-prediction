@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
+*.edf
+*.zip
+.DS_Store
+# course project description, kept local
+INSTRUCTIONS.md
